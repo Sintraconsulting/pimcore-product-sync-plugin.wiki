@@ -1,4 +1,4 @@
-#How to implement the Magento2 API services
+# How to implement the Magento2 API services
 
 Magento2 provides a large set of API services to manage categories, products, attributes an so on.
 A complete list of service examples are avalible in [Magento2 Documentation](http://devdocs.magento.com/swagger/index.html).
