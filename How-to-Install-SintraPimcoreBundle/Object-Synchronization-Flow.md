@@ -26,7 +26,7 @@ If you need to synchronize objects of other classes, you just need to:
 - **Synchronized At** (readonly): The last synchronization date
 
 <br>Every time that an object is saved on Pimcore: 
-- An instance of the **ServerObjectInfo** FieldCollection is automatically attached to the object for each [TargetServer that you have configured](/How-to-Install-SintraPimcoreBundle/Configure-a-TargetServer-for-Objects-Synchronization) if not already present in the object.
+- An instance of the **ServerObjectInfo** FieldCollection is automatically attached to the object for each [TargetServer that you have configured](Configure-a-TargetServer-for-Objects-Synchronization) if not already present in the object.
 
 - All the "Fields to Export" declared in the TargetServer are checked: if at least one of them has a different value compared to the previous one, "Synchronized" flag is set to false
 
