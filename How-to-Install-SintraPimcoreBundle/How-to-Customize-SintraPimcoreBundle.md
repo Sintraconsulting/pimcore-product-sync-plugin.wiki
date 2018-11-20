@@ -25,7 +25,7 @@ You are free to develop this bundle as you want.
 To extend some **SintraPimcoreBundle** functionalities you need to create the _SintraPimcoreBundle_ subfolder inside the _MyCustomBundle_ folder.
 Let's see some examples of functionalities extension.
 
-##Event Listeners
+## Event Listeners
 In order to extend the EventListener flow, you need to create an _ObjectListener_ class in the following path:
 _MyCustomBundle/SintraPimcoreBundle/EventListeners_ 
 
@@ -67,7 +67,7 @@ class ObjectListener extends AbstractObjectListener{
 You are free to create a specific event listener for each class or a common one.  These event listeners must implement the InterfaceListener provided by the **SintraPimcoreBundle**.
 Let's check the guide in [Event Listeners to handle Object Events](Event-Listeners-to-handle-Object-Events).
 
-##Object Synchronization Flow
+## Object Synchronization Flow
 The synchronization flow for each class of objects is managed by the _BaseSyncController_ class provided by the **SintraPimcoreBundle**.
 
 Let's say that, for example, for a specific server you need to customize the condition query used to retrieve objects that must be synchronized.
@@ -76,7 +76,7 @@ _MyCustomBundle/SintraPimcoreBundle/Controller/Sync/**ServerType**SyncController
 
 This class must extend the _BaseSyncController_ in order to override or extend its functionalities.
 
-##Service for Object Synchronization
+## Service for Object Synchronization
 The **SintraPimcoreBundle** provides a set of classes that allow you to properly invoke the server API.
 
 - The **BaseEcommerceService** class provides a set of common utils that can be used for kind of server and an abstract function that must be implemented for each type of server to define the API object structure.
@@ -93,7 +93,7 @@ Let's say for example that we want to export object of the "Product" class on a 
 If you must override some functionalities you just need to extends this classes, properly creating the correct subfolders in _MyCustomBundle/SintraPimcoreBundle/Services_ path.
 
 
-##How to add Integrations with other Server types
+## How to add Integrations with other Server types
 
 Until now, **SintraPimcoreBundle** provides integrations that permits to synchronize Pimcore objects in "_Magento 2_" and "_Shopify_" E-Commerce.
 
