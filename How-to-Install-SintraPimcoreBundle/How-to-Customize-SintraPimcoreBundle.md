@@ -1,4 +1,4 @@
-#How to Customize SintraPimcoreBundle
+# How to Customize SintraPimcoreBundle
 
 The **SintraPimcoreBundle** provides its own solution for [Event Listeners to handle Object Events](Event-Listeners-to-handle-Object-Events) and [Object Synchronization Flow](Object-Synchronization-Flow).
 If you need to customize some functionalities to achieve goals on your project, you can easily extend some natives **SintraPimcoreBundle** functionalities.
