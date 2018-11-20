@@ -30,14 +30,14 @@ For each of them, you need to set:
 - **Fields to Export**: A multi-selection list of Pimcore object's fields that you want to export on the server.
 Each time that an object is saved, all selected fields are checked: if at least one of them has a different value compared to the previous one, the object will be marked as "Not Synchronized" for this specific server.
 For localized fields, this check is repeated for each of the "Valid Languages" defined before.
-Check the [Object Synchronization Flow](/How-to-Install-SintraPimcoreBundle/Object-Synchronization-Flow) for more details.
+Check the [Object Synchronization Flow](/Object-Synchronization-Flow) for more details.
 
 ##Export Map
 In order to create or update an object on the server, you need to properly create the API call body (typically as a json string) to perform the operation. The **SintraPimcoreBundle** allow you to setup this directly by Pimcore interface without any hard-coded values or any configuration files.
 For each field that you need to export on the server, you need to set:
 - **Required**: Tells if the field is required for the server. You have to set a field as required for all API mandatory fields and for other fields that you need to be filled before object synchronization. 
 Each time that an object is saved, if all required fields are not empty the object will be marked as "Complete" for the server.
-Check the [Object Synchronization Flow](/How-to-Install-SintraPimcoreBundle/Object-Synchronization-Flow) for more details.
+Check the [Object Synchronization Flow](/Object-Synchronization-Flow) for more details.
 
 - **Class**: The Pimcore class in which the field is present
 
