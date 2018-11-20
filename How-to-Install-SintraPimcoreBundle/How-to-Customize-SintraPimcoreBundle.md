@@ -65,7 +65,7 @@ class ObjectListener extends AbstractObjectListener{
 ```
 
 You are free to create a specific event listener for each class or a common one.  These event listeners must implement the InterfaceListener provided by the **SintraPimcoreBundle**.
-Let's check the guide in [Event Listeners to handle Object Events](/Extend-and-Customize-Pimcore/Event-Listeners-to-handle-Object-Events).
+Let's check the guide in [Event Listeners to handle Object Events](Event-Listeners-to-handle-Object-Events).
 
 ##Object Synchronization Flow
 The synchronization flow for each class of objects is managed by the _BaseSyncController_ class provided by the **SintraPimcoreBundle**.
@@ -101,7 +101,7 @@ Potentially, it's possible to add integrations to connect with any other kind of
 Let's say, for example, that we want to add an integration with an "_Amazon_" platform.
 What we should do is:
 
-- Create or integrate in Pimcore a PHP client for the Amazon APIs. You can check a detailed example of [How to implement the Magento2 API services](/How-to-Install-SintraPimcoreBundle/How-to-Customize-SintraPimcoreBundle/How-to-implement-the-Magento2-API-services).
+- Create or integrate in Pimcore a PHP client for the Amazon APIs. You can check a detailed example of [How to implement the Magento2 API services](How-to-implement-the-Magento2-API-services).
 
 - Create an _AmazonServerInfo_ ObjectBrick to store Amazon server information (for example an API key) and set its reference in the TargetServer class.
 
