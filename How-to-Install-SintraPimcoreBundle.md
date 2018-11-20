@@ -3,7 +3,7 @@
 Once you have [Installed Pimcore](/Pimcore-Installation-Best-Practices), add the following dependencies to yours Pimcore _composer.json_ file 
 ``` json
 "require": {
-     "...",
+     "...": "...",
      "phpclassic/php-shopify": "v1.0.2",
      "springimport/swagger-magento2-client": "*@dev"
 },
