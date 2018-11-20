@@ -1,4 +1,4 @@
-#Object Synchronization Flow
+# Object Synchronization Flow
 
 Objects synchronization require the usage of the **ServerObjectInfo** FieldCollection provided by the **SintraPimcoreBundle**.
 In the skeleton of the "Product" class provided by the **SintraPimcoreBundle** this FieldCollection is already attached in the class definition.
