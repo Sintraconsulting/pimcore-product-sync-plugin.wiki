@@ -20,7 +20,7 @@ Settings -> Data Objects -> Bulk Import
 1. Duplicate the _Resources/Ecommerce/BaseEcommerceConfig.php.example_ file and remove the _.example_ extension.
 Edit the created _BaseEcommerceConfig.php_ file and set your own information.
 In order to override some **SintraPimcoreBundle** functionalities, properly set the custom bundle namespace.
-Check how to [Create a New Bundle](/Create-a-New-Bundle-\(Plugin\)) and [How to Customize SintraPimcoreBundle](/How-to-Install-SintraPimcoreBundle/How-to-Customize-SintraPimcoreBundle).
+Check how to [Create a New Bundle](Create-a-New-Bundle-\(Plugin\).md) and [How to Customize SintraPimcoreBundle](/How-to-Install-SintraPimcoreBundle/How-to-Customize-SintraPimcoreBundle).
 
 1. Enable and Install the **SintraPimcoreBundle** by the Pimcore Extensions Manager.
 You can achieve this point directly on Pimcore interface selecting:
