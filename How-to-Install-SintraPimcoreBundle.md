@@ -1,6 +1,6 @@
 # How to Install SintraPimcoreBundle
 
-Once you have [Installed Pimcore](/Pimcore-Installation-Best-Practices), add the following dependencies to yours Pimcore _composer.json_ file 
+Once you have [Installed Pimcore](Pimcore-Installation-Best-Practices), add the following dependencies to your Pimcore _composer.json_ file 
 ``` json
 "require": {
      "...": "...",
