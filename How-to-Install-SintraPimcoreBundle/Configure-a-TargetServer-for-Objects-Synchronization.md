@@ -1,4 +1,4 @@
-#Configure a TargetServer for Objects Synchronization
+# Configure a TargetServer for Objects Synchronization
 
 The **SintraPimcoreBundle** was implemented in order to create a synchronization flow from Pimcore to E-Commerce platforms such as _Magento 2_ and _Shopify_. 
 
