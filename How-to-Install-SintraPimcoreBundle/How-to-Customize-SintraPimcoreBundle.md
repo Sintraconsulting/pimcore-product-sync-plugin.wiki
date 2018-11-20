@@ -1,6 +1,6 @@
 #How to Customize SintraPimcoreBundle
 
-The **SintraPimcoreBundle** provides its own solution for [Event Listeners to handle Object Events](/How-to-Install-SintraPimcoreBundle/Event-Listeners-to-handle-Object-Events) and [Object Synchronization Flow](/How-to-Install-SintraPimcoreBundle/Object-Synchronization-Flow).
+The **SintraPimcoreBundle** provides its own solution for [Event Listeners to handle Object Events](Event-Listeners-to-handle-Object-Events) and [Object Synchronization Flow](Object-Synchronization-Flow).
 If you need to customize some functionalities to achieve goals on your project, you can easily extend some natives **SintraPimcoreBundle** functionalities.
 
 In order to accomplish that, firstly you have to declare your custom bundle name in the _BaseEcommerceConfig_ class.
