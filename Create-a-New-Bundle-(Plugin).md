@@ -17,6 +17,7 @@ The main file of your bundle; it must extend the **AbstractPimcoreBundle** class
 **Please Note** that Pimcore follow a simple but strict **name convention**. If you don't follow these rules, you may have to override some default methods; check these links for more details:
 
 [Best Practices for Reusable Bundles](http://symfony.com/doc/3.4/bundles/best_practices.html#bundles-naming-conventions)
+
 [Extension Documentation](http://symfony.com/doc/3.4/bundles/extension.html)
 
 - **Resources** folder
