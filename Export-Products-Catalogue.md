@@ -18,9 +18,19 @@ The service is paginated, and the following input parameters are managed:
 As already thought, the export will produce a physical json file.<br>
 There will be also a service response that help developers to manage future calls for the service. Response parameters are:
 
-* timestamp: the input timestamp parameter (if given)
-* offset: the input offset parameter (or the default one)
-* limit: the input limit parameter (or the default one)
-* productsNumber: the number of exported products
-* nextPageExists: tells if another page can be exported (with respect to offset and limit)
-* filename: name of the physical file that contains the exported products
+* **timestamp**: the input timestamp parameter (if given)
+* **offset**: the input offset parameter (or the default one)
+* **limit**: the input limit parameter (or the default one)
+* **productsNumber**: the number of exported products
+* **nextPageExists**: tells if another page can be exported (with respect to offset and limit)
+* **filename**: name of the physical file that contains the exported products
+
+## NOTES
+### Not Managed Field Types (2019-05-13)
+
+Almost all types of Pimcore field are managed in this export service. The following types are the only ones that are not supported:
+
+* Password
+* Reverse Many-To-Many Object Relation
+* Encrypted Field
+* Calculated Value
