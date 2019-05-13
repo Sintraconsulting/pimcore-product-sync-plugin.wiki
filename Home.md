@@ -4,6 +4,7 @@
         * [How to implement the Magento2 API services](How-to-implement-the-Magento2-API-services)
     * [Event Listeners to handle Object Events](Event-Listeners-to-handle-Object-Events)
     * [Object Synchronization Flow](Object-Synchronization-Flow)
+    * [Export Products Catalogue](Export-Products-Catalogue)
 * [Pimcore Installation Best Practices](Pimcore-Installation-Best-Practices)
 * [Create a New Bundle](Create-a-New-Bundle-\(Plugin\))
 * [Extend and Customize Pimcore](Extend-and-Customize-Pimcore)
