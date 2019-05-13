@@ -12,7 +12,9 @@ In order to properly install the **SintraPimcoreBundle**, follow these steps. Th
 
 1. Clone the repository in the _src/SintraPimcoreBundle_ directory in yours Pimcore installation
 
-1. Bulk import the _Exports/structure_configuration.json_ file in order to create Classes, FieldCollections and ObjectBricks needed  by the **SintraPimcoreBundle**.<br>
+1. Bulk import the configuration file that you will find inside the _Exports/_ folder in order to create Classes, FieldCollections and ObjectBricks needed  by the **SintraPimcoreBundle**.<br>
+* Pimcore < v5.6.0 ----> structure_configuration.json
+* Pimcore >= v5.6.0 ---> structure_configuration_v5.6.json
 <span style="color: darkorange">CAUTION: </span>In case that you already have defined a Pimcore class named "Product", export the class configuration in order to re-upload that later. This is necessary because bulk import replace classes definitions if the class name match. <br>
 You can achieve this point directly on Pimcore interface selecting:
 Settings -> Data Objects -> Bulk Import 
